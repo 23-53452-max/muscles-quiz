@@ -1,0 +1,157 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2566">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; -webkit-text-stroke: #000000}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; -webkit-text-stroke: #000000; min-height: 14.0px}
+    span.s1 {font-kerning: none}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">&lt;!DOCTYPE html&gt;</span></p>
+<p class="p1"><span class="s1">&lt;html lang="en"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;head&gt;</span></p>
+<p class="p1"><span class="s1">&lt;meta charset="UTF-8" /&gt;</span></p>
+<p class="p1"><span class="s1">&lt;meta name="viewport" content="width=device-width, initial-scale=1" /&gt;</span></p>
+<p class="p1"><span class="s1">&lt;title&gt;Full Muscle Matching Quiz&lt;/title&gt;</span></p>
+<p class="p1"><span class="s1">&lt;style&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>body { font-family: Arial, sans-serif; margin: 20px; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>h2 { margin-bottom: 10px; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>table { width: 100%; border-collapse: collapse; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>th, td { padding: 6px 8px; border: 1px solid #ddd; text-align: left; vertical-align: middle; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>select { width: 100%; padding: 4px; font-size: 14px; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>.correct { background-color: #c8f7c5; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>.wrong { background-color: #f7c5c5; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>button { padding: 10px 20px; font-size: 16px; margin-top: 20px; cursor: pointer; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>#score { font-size: 18px; margin-top: 15px; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>/* Make header sticky if needed */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>thead th { position: sticky; top: 0; background: #f0f8ff; }</span></p>
+<p class="p1"><span class="s1">&lt;/style&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/head&gt;</span></p>
+<p class="p1"><span class="s1">&lt;body&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;h2&gt;Full Muscle Matching Quiz&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1">&lt;p&gt;Select the correct &lt;b&gt;Region&lt;/b&gt;, &lt;b&gt;Origin&lt;/b&gt;, &lt;b&gt;Insertion&lt;/b&gt;, and &lt;b&gt;Action&lt;/b&gt; for each muscle.&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;table&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;thead&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;th&gt;Muscle&lt;/th&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;th&gt;Region&lt;/th&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;th&gt;Origin&lt;/th&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;th&gt;Insertion&lt;/th&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;th&gt;Action&lt;/th&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;/thead&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;tbody id="quizBody"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;!-- Rows will be injected here --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;/tbody&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/table&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;button onclick="checkAnswers()"&gt;Check Answers&lt;/button&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;p id="score"&gt;&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;script&gt;</span></p>
+<p class="p1"><span class="s1">// Complete quiz data: Muscle, Region, Origin, Insertion, Action</span></p>
+<p class="p1"><span class="s1">const quizData = [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>["Temporalis", "Head &amp; Neck", "Temporal fossa", "Coronoid process of mandible", "Elevates &amp; retracts mandible"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>["Sternocleidomastoid", "Head &amp; Neck", "Manubrium &amp; clavicle", "Mastoid process", "Flexes neck; rotates head"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>["Platysma", "Head &amp; Neck", "Fascia over deltoid &amp; pectoralis major", "Mandible &amp; skin of mouth", "Tenses skin of neck"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>["Buccinator", "Head &amp; Neck", "Alveolar processes of maxilla &amp; mandible", "Orbicularis oris", "Compresses cheek"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>["Orbicularis oculi", "Head &amp; Neck", "Medial orbital margin", "Eyelids", "Closes eye"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>["Orbicularis oris", "Head &amp; Neck", "Maxilla &amp; mandible", "Skin around mouth", "Closes lips"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>["Trapezius (upper fibers)", "Head &amp; Neck", "External occipital protuberance &amp; nuchal ligament", "Clavicle &amp; scapular spine", "Elevates scapula; extends neck"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>["Pectoralis major", "Thorax", "Clavicle, sternum, costal cartilages 1–6", "Intertubercular groove of humerus", "Adducts &amp; medially rotates arm"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>["Pectoralis minor", "Thorax", "Ribs 3–5 near costal cartilages", "Coracoid process of scapula", "Protracts scapula"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>["External intercostals", "Thorax", "Inferior border of superior rib", "Superior border of inferior rib", "Elevates ribs (inspiration)"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>["Biceps brachii", "Upper Limb", "Coracoid process &amp; supraglenoid tubercle", "Radial tuberosity", "Flexes elbow &amp; supinates forearm"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>["Triceps brachii", "Upper Limb", "Infraglenoid tubercle &amp; posterior humerus", "Olecranon of ulna", "Extends elbow"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>["Brachialis", "Upper Limb", "Anterior humerus", "Coronoid process of ulna", "Flexes elbow"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>["Flexor carpi radialis", "Upper Limb", "Medial epicondyle of humerus", "Base of 2nd metacarpal", "Flexes &amp; abducts wrist"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>["Flexor carpi ulnaris", "Upper Limb", "Medial epicondyle &amp; olecranon", "Pisiform, hamate, 5th metacarpal", "Flexes &amp; adducts wrist"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>["Extensor carpi ulnaris", "Upper Limb", "Lateral epicondyle of humerus", "Base of 5th metacarpal", "Extends &amp; adducts wrist"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>["Pronator teres", "Upper Limb", "Medial epicondyle", "Mid-lateral radius", "Pronates forearm"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>["Rectus abdominis", "Abdomen", "Pubic crest &amp; symphysis", "Xiphoid process &amp; costal cartilages 5–7", "Flexes vertebral column; compresses abdomen"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>["External oblique", "Abdomen", "Lower 8 ribs", "Linea alba, pubic crest", "Compresses abdomen; rotates trunk"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>["Internal oblique", "Abdomen", "Lumbar fascia, iliac crest", "Linea alba, pubic crest", "Compresses abdomen; rotates trunk"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>["Transversus abdominis", "Abdomen", "Inguinal ligament, lumbar fascia, costal cartilages 7–12", "Linea alba, pubic crest", "Compresses abdominal contents"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>["Latissimus dorsi", "Back", "Thoracolumbar fascia, iliac crest, lower ribs", "Intertubercular groove of humerus", "Extends, adducts, medially rotates arm"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>["Gluteus maximus", "Lower Limb", "Ilium, sacrum, coccyx", "Gluteal tuberosity &amp; IT band", "Extends &amp; laterally rotates hip"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>["Gluteus medius", "Lower Limb", "Ilium (between anterior &amp; posterior gluteal lines)", "Greater trochanter", "Abducts &amp; medially rotates thigh"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>["Vastus lateralis", "Lower Limb", "Greater trochanter &amp; linea aspera", "Patella via quadriceps tendon", "Extends knee"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>["Vastus medialis", "Lower Limb", "Linea aspera", "Patella via quadriceps tendon", "Extends knee"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>["Biceps femoris", "Lower Limb", "Ischial tuberosity", "Head of fibula", "Extends hip; flexes knee"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>["Semitendinosus", "Lower Limb", "Ischial tuberosity", "Medial surface of tibia", "Extends hip; flexes knee"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>["Gastrocnemius", "Lower Limb", "Femoral condyles", "Calcaneus via Achilles tendon", "Plantarflexes ankle; flexes knee"],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>["Soleus", "Lower Limb", "Posterior tibia &amp; fibula", "Calcaneus via Achilles tendon", "Plantarflexes ankle"]</span></p>
+<p class="p1"><span class="s1">];</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">// Unique options for dropdowns (gathered from quizData)</span></p>
+<p class="p1"><span class="s1">const regions = [...new Set(quizData.map(d =&gt; d[1]))].sort();</span></p>
+<p class="p1"><span class="s1">const origins = [...new Set(quizData.map(d =&gt; d[2]))].sort();</span></p>
+<p class="p1"><span class="s1">const insertions = [...new Set(quizData.map(d =&gt; d[3]))].sort();</span></p>
+<p class="p1"><span class="s1">const actions = [...new Set(quizData.map(d =&gt; d[4]))].sort();</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">// Function to create option tags for dropdown</span></p>
+<p class="p1"><span class="s1">function createOptions(options) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>return options.map(opt =&gt; `&lt;option value="${opt}"&gt;${opt}&lt;/option&gt;`).join("");</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">// Create table rows dynamically</span></p>
+<p class="p1"><span class="s1">const tbody = document.getElementById("quizBody");</span></p>
+<p class="p1"><span class="s1">quizData.forEach((item, idx) =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>const row = document.createElement("tr");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>row.innerHTML = `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;td&gt;${item[0]}&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;td&gt;&lt;select id="region${idx}"&gt;&lt;option value=""&gt;--Select--&lt;/option&gt;${createOptions(regions)}&lt;/select&gt;&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;td&gt;&lt;select id="origin${idx}"&gt;&lt;option value=""&gt;--Select--&lt;/option&gt;${createOptions(origins)}&lt;/select&gt;&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;td&gt;&lt;select id="insert${idx}"&gt;&lt;option value=""&gt;--Select--&lt;/option&gt;${createOptions(insertions)}&lt;/select&gt;&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;td&gt;&lt;select id="action${idx}"&gt;&lt;option value=""&gt;--Select--&lt;/option&gt;${createOptions(actions)}&lt;/select&gt;&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>tbody.appendChild(row);</span></p>
+<p class="p1"><span class="s1">});</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">// Check answers function</span></p>
+<p class="p1"><span class="s1">function checkAnswers() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>let score = 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>const total = quizData.length * 4;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>quizData.forEach((item, idx) =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>const r = document.getElementById(`region${idx}`);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>const o = document.getElementById(`origin${idx}`);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>const i = document.getElementById(`insert${idx}`);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>const a = document.getElementById(`action${idx}`);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>// Reset classes</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>r.className = "";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>o.className = "";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>i.className = "";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>a.className = "";</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>if (r.value === item[1]) { r.classList.add("correct"); score++; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>else if (r.value !== "") { r.classList.add("wrong"); }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>if (o.value === item[2]) { o.classList.add("correct"); score++; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>else if (o.value !== "") { o.classList.add("wrong"); }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>if (i.value === item[3]) { i.classList.add("correct"); score++; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>else if (i.value !== "") { i.classList.add("wrong"); }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>if (a.value === item[4]) { a.classList.add("correct"); score++; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>else if (a.value !== "") { a.classList.add("wrong"); }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>});</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>document.getElementById("score").innerHTML = `&lt;b&gt;Your Score: ${score} / ${total}&lt;/b&gt;`;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p1"><span class="s1">&lt;/script&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;/body&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/html&gt;</span></p>
+</body>
+</html>
